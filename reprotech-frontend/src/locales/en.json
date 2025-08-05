@@ -1,0 +1,865 @@
+{
+  "common": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "create": "Create",
+    "update": "Update",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "open": "Open",
+    "view": "View",
+    "details": "Details",
+    "settings": "Settings",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "help": "Help",
+    "support": "Support",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language",
+    "direction": "Direction",
+    "english": "English",
+    "arabic": "العربية",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "refresh": "Refresh",
+    "print": "Print",
+    "download": "Download",
+    "upload": "Upload",
+    "add": "Add",
+    "remove": "Remove",
+    "select": "Select",
+    "all": "All",
+    "none": "None",
+    "date": "Date",
+    "time": "Time",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "name": "Name",
+    "description": "Description",
+    "notes": "Notes",
+    "actions": "Actions"
+  },
+  "auth": {
+    "login": {
+      "title": "Login to Reprotech",
+      "subtitle": "Veterinary Biotechnology Platform",
+      "email": "Email Address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "loginButton": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up here",
+      "invalidCredentials": "Invalid email or password",
+      "loginSuccess": "Login successful",
+      "loginError": "Login failed"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join Reprotech Platform",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "role": "Role",
+      "registerButton": "Create Account",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in here",
+      "passwordMismatch": "Passwords do not match",
+      "registerSuccess": "Account created successfully",
+      "registerError": "Registration failed"
+    },
+    "roles": {
+      "admin": "Administrator",
+      "veterinarian": "Veterinarian",
+      "technician": "Laboratory Technician",
+      "manager": "Lab Manager",
+      "viewer": "Viewer"
+    }
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "animalManagement": "Animal Management",
+    "reproduction": "Reproduction",
+    "clinicalLab": "Clinical & Lab",
+    "genomicsIntelligence": "Genomics & Intelligence",
+    "researchStudies": "Research & Studies",
+    "customerCRM": "Customer & CRM",
+    "financeCostCenters": "Finance & Cost Centers",
+    "inventoryManagement": "Inventory Management",
+    "biobankSamples": "Biobank & Samples",
+    "humanResources": "Human Resources",
+    "tenderManagement": "Tender Management",
+    "developerTools": "Developer Tools"
+  },
+  "workflows": {
+    "commandCenter": "Command Center",
+    "animalLifecycle": "Animal Lifecycle", 
+    "reproduction": {
+      "title": "Reproduction Workflow",
+      "calendar": "Reproductive Calendar",
+      "breeding": "Breeding Programs",
+      "ultrasound": "Ultrasound Monitoring",
+      "opu": "Ovum Collection",
+      "fertilization": "Fertilization Lab",
+      "flushing": "Embryo Flushing",
+      "embryoTransfer": "Embryo Transfer",
+      "intelligence": "Reproduction Intelligence"
+    },
+    "laboratory": "Laboratory Operations",
+    "genetics": "Genetic Intelligence",
+    "business": "Business Operations",
+    "supply": "Supply Chain",
+    "research": "Research & Development"
+  },
+  "modules": {
+    "dashboard": {
+      "analytics": "Analytics Dashboard",
+      "analyticsDesc": "Comprehensive analytics and reporting",
+      "monitoring": "Real-time Monitoring",
+      "monitoringDesc": "Live system monitoring and alerts",
+      "analyticsFeatures": {
+        "performance": "Real-time performance metrics",
+        "breeding": "Breeding success rate analysis",
+        "labEfficiency": "Laboratory efficiency tracking",
+        "geneticDiversity": "Genetic diversity monitoring",
+        "customerSatisfaction": "Customer satisfaction insights",
+        "financial": "Financial performance reports",
+        "predictive": "Predictive analytics",
+        "customDashboard": "Custom dashboard creation"
+      },
+      "metrics": {
+        "totalAnimals": "Total Animals",
+        "animalsChange": "+12 this month",
+        "successRate": "Success Rate",
+        "successChange": "+2.1% this month",
+        "labTests": "Lab Tests",
+        "labChange": "+156 this week",
+        "activeProjects": "Active Projects",
+        "projectsChange": "+5 this week"
+      },
+      "charts": {
+        "breedingTrends": "Breeding Success Trends",
+        "chartPlaceholder": "Chart will appear here",
+        "geneticDiversity": "Genetic Diversity",
+        "geneticPlaceholder": "Genetic analysis charts"
+      },
+      "actions": {
+        "createReport": "Create Report",
+        "importData": "Import Data"
+      },
+      "recentActivities": {
+        "title": "Recent Activities",
+        "noActivities": "No recent activities",
+        "loadingActivities": "Loading activities...",
+        "viewAll": "View All Activities"
+      },
+      "systemAlerts": {
+        "title": "System Alerts",
+        "noAlerts": "No system alerts",
+        "loadingAlerts": "Loading alerts...",
+        "dismissAlert": "Dismiss Alert",
+        "viewAll": "View All Alerts",
+        "levels": {
+          "high": "High Priority",
+          "medium": "Medium Priority", 
+          "low": "Low Priority"
+        }
+      },
+      "autoTranslation": {
+        "enabled": "Auto-translation enabled",
+        "disabled": "Auto-translation disabled",
+        "translating": "Translating content...",
+        "translationFailed": "Translation failed, showing original text",
+        "cacheStats": "Translation cache contains {{count}} entries"
+      }
+    },
+    "animals": {
+      "title": "Animal Database",
+      "subtitle": "Core data foundation for all workflows and modules",
+      "addAnimal": "Add Animal",
+      "editAnimal": "Edit Animal",
+      "viewAnimal": "View Animal",
+      "deleteAnimal": "Delete Animal",
+      "exportCSV": "Export CSV",
+      "import": "Import",
+      "manageIDs": "Manage IDs",
+      "searchPlaceholder": "Search animals by ID, name, microchip, customer, or internal number...",
+      "filters": "Filters",
+      "clear": "Clear",
+      "clearSelection": "Clear selection",
+      "exportSelected": "Export Selected",
+      "bulkEdit": "Bulk Edit",
+      "deleteConfirmation": "Are you sure you want to delete this animal?",
+      "stats": {
+        "totalAnimals": "Total Animals",
+        "active": "Active",
+        "withInternalNumber": "With Internal #",
+        "inWorkflows": "In Workflows",
+        "withGenomicData": "With Genomic Data",
+        "recentlyAdded": "Recently Added"
+      },
+      "filters": {
+        "species": "Species",
+        "allSpecies": "All Species",
+        "role": "Role",
+        "allRoles": "All Roles",
+        "status": "Status",
+        "allStatuses": "All Statuses",
+        "hasInternalNumber": "Has Internal #",
+        "inWorkflow": "In Workflow"
+      },
+      "table": {
+        "animal": "Animal",
+        "roles": "Roles",
+        "internalNumber": "Internal #",
+        "microchip": "Microchip",
+        "status": "Status",
+        "activity": "Activity",
+        "workflow": "Workflow",
+        "actions": "Actions",
+        "noNumber": "No number",
+        "noWorkflow": "No workflow"
+      },
+      "pagination": {
+        "showing": "Showing",
+        "to": "to",
+        "of": "of",
+        "animals": "animals",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "selection": {
+        "selected": "selected",
+        "animal": "animal",
+        "animals": "animals"
+      },
+      "species": {
+        "CAMEL": "Camel",
+        "BOVINE": "Bovine", 
+        "EQUINE": "Equine",
+        "OVINE": "Ovine",
+        "CAPRINE": "Caprine",
+        "POULTRY": "Poultry"
+      },
+      "status": {
+        "ACTIVE": "Active",
+        "INACTIVE": "Inactive",
+        "QUARANTINE": "Quarantine",
+        "SOLD": "Sold",
+        "DECEASED": "Deceased",
+        "TRANSFERRED": "Transferred"
+      },
+      "roles": {
+        "DONOR": "Donor",
+        "RECIPIENT": "Recipient", 
+        "BREEDING_MALE": "Breeding Male",
+        "BREEDING_FEMALE": "Breeding Female",
+        "RESEARCH": "Research",
+        "CONTROL": "Control",
+        "PRODUCTION": "Production"
+      },
+      "activities": {
+        "ultrasound": "Ultrasound",
+        "embryoTransfer": "Embryo Transfer",
+        "breeding": "Breeding",
+        "labResults": "Lab Results",
+        "vaccinations": "Vaccinations",
+        "phenotype": "Phenotype",
+        "internalMedicine": "Internal Medicine",
+        "flushing": "Flushing",
+        "semenCollection": "Semen Collection"
+      },
+      "messages": {
+        "loadingAnimals": "Loading animals...",
+        "noAnimalsFound": "No animals found",
+        "errorLoadingAnimals": "Error loading animals",
+        "animalSaved": "Animal saved successfully",
+        "animalDeleted": "Animal deleted successfully",
+        "importSuccessful": "Import completed successfully",
+        "exportSuccessful": "Export completed successfully"
+      },
+      "tooltips": {
+        "copyAnimalID": "Click to copy Animal ID",
+        "viewProfile": "View detailed profile",
+        "editAnimal": "Edit animal information",
+        "deleteAnimal": "Delete this animal",
+        "hasWarnings": "This animal has warnings"
+      }
+    },
+    "phenotype": {
+      "title": "Phenotype Analysis",
+      "subtitle": "Phenotypic data and analysis"
+    },
+    "vaccinations": {
+      "title": "Vaccinations",
+      "subtitle": "Vaccination records and schedules"
+    },
+    "media": {
+      "title": "Media Preparation",
+      "subtitle": "Laboratory media and solution management",
+      "dashboard": "Dashboard",
+      "preparation": "Media Preparation",
+      "selector": "Media Selector",
+      "builder": "Multi-Media Builder",
+      "master": "Media Master",
+      "fields": {
+        "batchId": "Batch ID",
+        "mediaType": "Media Type",
+        "volume": "Volume",
+        "concentration": "Concentration",
+        "pH": "pH Level",
+        "osmolality": "Osmolality",
+        "sterility": "Sterility Status",
+        "expiryDate": "Expiry Date",
+        "qualityControl": "Quality Control",
+        "approvalStatus": "Approval Status"
+      },
+      "types": {
+        "cultureMedium": "Culture Medium",
+        "washingMedium": "Washing Medium",
+        "maturationMedium": "Maturation Medium",
+        "fertilizationMedium": "Fertilization Medium",
+        "developmentMedium": "Development Medium"
+      },
+      "status": {
+        "preparing": "Preparing",
+        "ready": "Ready",
+        "inUse": "In Use",
+        "expired": "Expired",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      }
+    },
+    "clinical": {
+      "title": "Clinical Hub",
+      "subtitle": "Centralized clinical workflow management",
+      "workflowTemplates": "Workflow Templates",
+      "clinicalHistory": "Clinical History",
+      "todaysTasks": "Today's Tasks",
+      "activeWorkflows": "Active Workflows",
+      "performance": "Performance Analytics"
+    },
+    "reproduction": {
+      "title": "Reproduction Hub",
+      "subtitle": "Comprehensive reproductive workflow and analytics",
+      "calendar": "Reproduction Calendar",
+      "calendarDesc": "Unified reproductive activity calendar",
+      "integrationHub": "Integration Hub",
+      "integrationHubDesc": "Unified workflow management & cross-module analytics",
+      "ultrasound": "Ultrasound",
+      "ultrasoundDesc": "Ultrasound examinations and reproductive monitoring",
+      "breeding": "Breeding",
+      "breedingDesc": "Breeding programs and genetics",
+      "opu": "OPU (Ovum Pick-Up)",
+      "opuDesc": "Ovum pick-up sessions and oocyte collection",
+      "embryoDetail": "Embryo Detail",
+      "embryoDetailDesc": "Comprehensive embryo tracking and quality assessment",
+      "flushing": "Flushing",
+      "flushingDesc": "Embryo flushing procedures",
+      "embryoTransfer": "Embryo Transfer",
+      "embryoTransferDesc": "Embryo transfer management",
+      "semenManagement": "Semen Management",
+      "semenManagementDesc": "Semen collection and analysis",
+      "fertilization": "Fertilization",
+      "fertilizationDesc": "IVF, ICSI, and SCNT fertilization management",
+      "reproductionHub": "Reproduction Hub",
+      "reproductionHubDesc": "Central Intelligence & Control for Reproductive Management"
+    },
+    "laboratory": {
+      "title": "Laboratory Management",
+      "subtitle": "Complete laboratory operations",
+      "sampleManagement": "Sample Management",
+      "qualityControl": "Quality Control",
+      "equipmentMonitoring": "Equipment Monitoring",
+      "resultAnalysis": "Result Analysis"
+    },
+    "inventory": {
+      "title": "Inventory Management",
+      "subtitle": "Stock and supply chain management",
+      "items": "Items",
+      "batches": "Batches",
+      "movements": "Movements",
+      "locations": "Storage Locations",
+      "orders": "Purchase Orders",
+      "alerts": "Threshold Alerts"
+    },
+    "finance": {
+      "title": "Finance Management",
+      "subtitle": "Financial operations and reporting",
+      "invoicing": "Invoicing",
+      "payments": "Payments",
+      "reports": "Financial Reports",
+      "budgeting": "Budget Management"
+    },
+    "hr": {
+      "title": "Human Resources",
+      "subtitle": "HR management and payroll",
+      "employees": "Employees",
+      "attendance": "Attendance",
+      "payroll": "Payroll",
+      "benefits": "Benefits",
+      "compliance": "KSA Compliance"
+    },
+    "clinicalLab": {
+      "title": "Clinical & Lab",
+      "subtitle": "Centralized clinical and laboratory management",
+      "internalMedicine": "Internal Medicine",
+      "internalMedicineDesc": "Internal medicine and diagnostics",
+      "clinicalManagement": "Clinical Management",
+      "clinicalManagementDesc": "Clinical workflow management",
+      "clinicalScheduling": "Clinical Scheduling",
+      "clinicalSchedulingDesc": "Appointment and procedure scheduling",
+      "laboratory": "Laboratory",
+      "laboratoryDesc": "Laboratory management and testing",
+      "labResults": "Lab Results",
+      "labResultsDesc": "Laboratory results and analysis",
+      "mediaPreparation": "Media Preparation",
+      "mediaPreparationDesc": "Media formula management, batch preparation, and quality control",
+      "mediaMaster": "Media Master",
+      "mediaMasterDesc": "Media formula definition and chemical specifications",
+      "mediaStock": "Media Stock Tracker",
+      "mediaStockDesc": "Stock tracking, consumption logging, and storage management",
+      "mediaSelectorDemo": "Media Selector Demo",
+      "mediaSelectorDemoDesc": "Reusable media selection component for procedure integration",
+      "mediaDashboard": "Media Dashboard",
+      "mediaDashboardDesc": "Overview dashboard with alerts, statistics, and analytics",
+      "mediaAuditLog": "Media Audit Log",
+      "mediaAuditLogDesc": "Complete audit trail for media lifecycle and usage tracking",
+      "multiMediaBuilder": "Multi-Media Builder",
+      "multiMediaBuilderDesc": "Create layered media formulations with base media and sub-formulas",
+      "mediaPerformanceAnalytics": "Media Performance Analytics",
+      "mediaPerformanceAnalyticsDesc": "Track how media batches affect reproductive outcomes and embryo development"
+    },
+    "genomics": {
+      "aiAnalytics": "AI Analytics & Intelligence",
+      "aiAnalyticsDesc": "AI-powered predictive analytics & machine learning insights",
+      "snpAnalysis": "SNP Analysis",
+      "snpAnalysisDesc": "Single nucleotide polymorphism analysis",
+      "beadchipMappings": "BeadChip Mappings",
+      "beadchipMappingsDesc": "BeadChip array mappings and data",
+      "genomicIntelligence": "Genomic Intelligence",
+      "genomicIntelligenceDesc": "AI-powered genomic analysis",
+      "dataIntegration": "Data Integration",
+      "dataIntegrationDesc": "Data integration and harmonization"
+    },
+    "research": {
+      "title": "Research & Studies",
+      "subtitle": "Comprehensive research lifecycle management",
+      "management": "Research Management",
+      "managementDesc": "Comprehensive research lifecycle management"
+    },
+    "crm": {
+      "title": "Advanced CRM System",
+      "subtitle": "Comprehensive Customer Relationship Management for Veterinary Biotechnology",
+      "customers": "Customers",
+      "customersDesc": "Customer relationship management",
+      "addCustomer": "Add Customer",
+      "export": "Export",
+      "tabs": {
+        "customers": "Customer Management",
+        "customersDesc": "Manage customer profiles and relationships",
+        "documents": "Document Center", 
+        "documentsDesc": "Centralized document management",
+        "portal": "Customer Portal",
+        "portalDesc": "Customer self-service portal",
+        "analytics": "Analytics & Reports",
+        "analyticsDesc": "Customer analytics and reporting",
+        "invoices": "Financial Management",
+        "invoicesDesc": "Invoices and payment tracking",
+        "contracts": "Contract Management",
+        "contractsDesc": "Contract lifecycle management",
+        "integration": "Module Integration",
+        "integrationDesc": "Cross-module integration"
+      },
+      "stats": {
+        "total": "Total",
+        "active": "Active",
+        "premium": "Premium",
+        "revenue": "Revenue",
+        "avgAnimals": "Avg Animals",
+        "newThisMonth": "New This Month"
+      },
+      "search": {
+        "placeholder": "Search customers...",
+        "filters": "Filters",
+        "allCategories": "All Categories",
+        "allStatuses": "All Statuses",
+        "allRegions": "All Regions"
+      },
+      "categories": {
+        "standard": "Standard",
+        "premium": "Premium",
+        "vip": "VIP",
+        "research": "Research"
+      },
+      "statuses": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "suspended": "Suspended"
+      },
+      "regions": {
+        "riyadh": "Riyadh",
+        "dubai": "Dubai",
+        "abuDhabi": "Abu Dhabi",
+        "dammam": "Dammam",
+        "jeddah": "Jeddah",
+        "medina": "Medina",
+        "tabuk": "Tabuk",
+        "alKhobar": "Al Khobar",
+        "taif": "Taif"
+      },
+      "table": {
+        "select": "Select",
+        "customer": "Customer",
+        "contact": "Contact",
+        "category": "Category",
+        "animals": "Animals",
+        "revenue": "Revenue",
+        "status": "Status",
+        "actions": "Actions",
+        "selectAll": "Select All"
+      },
+      "actions": {
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete",
+        "selected": "selected",
+        "bulkDelete": "Delete"
+      },
+      "pagination": {
+        "showing": "Showing",
+        "to": "to",
+        "of": "of",
+        "results": "results",
+        "page": "Page",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "loading": {
+        "customers": "Loading customers..."
+      },
+      "messages": {
+        "deleteConfirmation": "Delete {{count}} selected customers?",
+        "noCustomers": "No customers found",
+        "errorLoading": "Error loading customers"
+      },
+      "documentCenter": {
+        "title": "Document Management Center",
+        "description": "Centralized document repository with version control, security, and collaboration features",
+        "communications": "Communications",
+        "communicationsDesc": "Letters, emails, meeting minutes",
+        "contractsLegal": "Contracts & Legal",
+        "contractsLegalDesc": "Agreements, NDAs, compliance documents",
+        "technicalReports": "Technical Reports",
+        "technicalReportsDesc": "Analysis results, genomic reports"
+      },
+      "customerPortal": {
+        "title": "Customer Portal Dashboard",
+        "description": "Secure customer self-service portal with multi-factor authentication",
+        "secureAccess": "Secure Access",
+        "secureAccessDesc": "Multi-factor authentication, role-based permissions",
+        "mobileResponsive": "Mobile Responsive",
+        "mobileResponsiveDesc": "Optimized for desktop, tablet, and mobile devices"
+      },
+      "analyticsReports": {
+        "title": "Advanced Analytics & Reporting",
+        "description": "Comprehensive analytics with customizable reports and data visualization",
+        "activityAnalytics": "Activity Analytics",
+        "activityAnalyticsDesc": "Interaction tracking, engagement scores",
+        "financialAnalytics": "Financial Analytics",
+        "financialAnalyticsDesc": "Revenue trends, profitability analysis",
+        "reproductiveMetrics": "Reproductive Metrics",
+        "reproductiveMetricsDesc": "Success rates, quality trends",
+        "customReports": "Custom Reports",
+        "customReportsDesc": "PDF/Excel export, scheduled reports"
+      },
+      "financialManagement": {
+        "title": "Financial Management & Invoicing",
+        "description": "Complete invoice lifecycle management with payment tracking and financial analytics",
+        "invoiceManagement": "Invoice Management",
+        "invoiceManagementDesc": "Generation, approval, delivery tracking",
+        "paymentProcessing": "Payment Processing",
+        "paymentProcessingDesc": "Multiple payment methods, automated reminders",
+        "financialAnalytics": "Financial Analytics",
+        "financialAnalyticsDesc": "Cash flow, aging reports, profitability"
+      },
+      "contractManagement": {
+        "title": "Contract Lifecycle Management",
+        "description": "End-to-end contract management with automated workflows and compliance tracking",
+        "creationApproval": "Creation & Approval",
+        "creationApprovalDesc": "Template-based generation, workflow approval",
+        "versionControl": "Version Control",
+        "versionControlDesc": "Amendment tracking, history management",
+        "automatedAlerts": "Automated Alerts",
+        "automatedAlertsDesc": "Expiration warnings, renewal reminders",
+        "performanceTracking": "Performance Tracking",
+        "performanceTrackingDesc": "Compliance monitoring, KPI metrics"
+      },
+      "moduleIntegration": {
+        "title": "Cross-Module Integration Hub",
+        "description": "Seamless integration with all Reprotech modules for unified data management",
+        "animalManagement": "Animal Management",
+        "animalManagementItems": [
+          "Ownership tracking",
+          "Health records integration",
+          "Performance data sync"
+        ],
+        "reproductionHub": "Reproduction Hub",
+        "reproductionHubItems": [
+          "Service history tracking",
+          "Genomic data integration",
+          "Success rate analytics"
+        ],
+        "inventoryFinance": "Inventory & Finance",
+        "inventoryFinanceItems": [
+          "Resource utilization",
+          "Cost allocation",
+          "Supplier relationships"
+        ]
+      }
+    },
+    "finance": {
+      "title": "Finance Management",
+      "subtitle": "Financial operations and reporting",
+      "management": "Finance Management",
+      "managementDesc": "Comprehensive financial management with cost center analysis"
+    },
+    "inventory": {
+      "title": "Inventory Management",
+      "subtitle": "Complete inventory and stock management system",
+      "control": "Inventory Control",
+      "controlDesc": "Complete inventory and stock management system",
+      "moduleIntegration": "Module Integration",
+      "moduleIntegrationDesc": "Cross-module integration and procedure kit management",
+      "biobankIntegration": "Biobank Integration",
+      "biobankIntegrationDesc": "LN₂ tank management and biobank sample tracking",
+      "procurementManagement": "Procurement Management",
+      "procurementManagementDesc": "Supplier management and purchase order automation",
+      "analytics": "Inventory Analytics",
+      "analyticsDesc": "AI-powered analytics and predictive insights"
+    },
+    "biobank": {
+      "title": "Biobank & Samples",
+      "subtitle": "Comprehensive biological sample tracking and management",
+      "sampleManagement": "Sample Management",
+      "sampleManagementDesc": "Comprehensive biological sample tracking and management",
+      "biobank": "Biobank",
+      "biobankDesc": "Biobank sample management"
+    },
+    "hr": {
+      "title": "Human Resources",
+      "subtitle": "Employee management, attendance, and leave tracking",
+      "management": "HR Management",
+      "managementDesc": "Employee management, attendance, and leave tracking"
+    },
+    "tender": {
+      "title": "Tender Management",
+      "subtitle": "Government and institutional tender management system",
+      "management": "Tender Management",
+      "managementDesc": "Government and institutional tender management system"
+    },
+    "developer": {
+      "title": "Developer Tools",
+      "subtitle": "Tools for system integrity validation and media preparation",
+      "systemIntegrityValidator": "System Integrity Validator",
+      "systemIntegrityValidatorDesc": "Comprehensive validation of all 8 media preparation modules for production readiness"
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome to Reprotech",
+    "overview": "System Overview",
+    "quickStats": "Quick Statistics",
+    "recentActivity": "Recent Activity",
+    "systemHealth": "System Health",
+    "notifications": "Notifications",
+    "shortcuts": "Quick Actions"
+  },
+  "forms": {
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "minLength": "Minimum {{count}} characters required",
+      "maxLength": "Maximum {{count}} characters allowed",
+      "numeric": "Please enter a valid number",
+      "positive": "Value must be positive",
+      "dateFormat": "Please enter a valid date",
+      "phoneFormat": "Please enter a valid phone number"
+    },
+    "placeholders": {
+      "selectOption": "Select an option...",
+      "searchHere": "Search here...",
+      "enterText": "Enter text...",
+      "selectDate": "Select date...",
+      "uploadFile": "Upload file..."
+    }
+  },
+  "messages": {
+    "success": {
+      "saved": "Data saved successfully",
+      "updated": "Data updated successfully",
+      "deleted": "Data deleted successfully",
+      "created": "Data created successfully",
+      "imported": "Data imported successfully",
+      "exported": "Data exported successfully"
+    },
+    "error": {
+      "genericError": "An error occurred. Please try again.",
+      "networkError": "Network connection error",
+      "serverError": "Server error. Please contact support.",
+      "notFound": "Resource not found",
+      "unauthorized": "Unauthorized access",
+      "forbidden": "Access forbidden",
+      "validationError": "Please check your input data"
+    },
+    "confirmation": {
+      "delete": "Are you sure you want to delete this item?",
+      "unsavedChanges": "You have unsaved changes. Are you sure you want to leave?",
+      "logout": "Are you sure you want to logout?"
+    }
+  },
+  "settings": {
+    "title": "User Settings",
+    "subtitle": "Manage your account preferences and security",
+    "general": "General Settings",
+    "security": "Security Settings",
+    "notifications": "Notification Preferences",
+    "language": "Language & Region",
+    "theme": "Theme Preferences",
+    "backup": "Backup & Restore",
+    "tabs": {
+      "profile": "Profile",
+      "preferences": "Preferences", 
+      "password": "Password"
+    },
+    "profile": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "updateProfile": "Update Profile",
+      "profileUpdated": "Profile Updated",
+      "updateSuccess": "Your profile has been updated successfully",
+      "updateError": "Failed to update profile. Please try again."
+    },
+    "preferences": {
+      "language": "Language Settings",
+      "selectLanguage": "Select Language",
+      "currentLanguage": "Current Language",
+      "theme": "Theme Settings",
+      "lightTheme": "Light",
+      "darkTheme": "Dark",
+      "notifications": "Notification Preferences",
+      "emailNotifications": "Email Notifications",
+      "pushNotifications": "Push Notifications", 
+      "smsNotifications": "SMS Notifications",
+      "updatePreferences": "Update Preferences",
+      "preferencesUpdated": "Preferences Updated",
+      "updateSuccess": "Your preferences have been updated successfully",
+      "updateError": "Failed to update preferences. Please try again.",
+      "switchLanguage": "Switch language",
+      "openLanguageMenu": "Open language menu",
+      "languageChanged": "Language changed successfully"
+    },
+    "password": {
+      "changePassword": "Change Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "requirements": "Password Requirements",
+      "minLength": "At least 6 characters",
+      "uppercase": "One uppercase letter",
+      "number": "One number",
+      "passwordChanged": "Password Changed",
+      "changeSuccess": "Your password has been changed successfully",
+      "changeError": "Failed to change password. Please try again."
+    }
+  },
+
+  "notifications": {
+    "title": "Notifications",
+    "openCenter": "Open notification center",
+    "all": "All",
+    "info": "Info",
+    "success": "Success",
+    "warning": "Warning",
+    "error": "Error",
+    "markAsRead": "Mark as read",
+    "markAllRead": "Mark all read",
+    "remove": "Remove",
+    "clearAll": "Clear all",
+    "noNotifications": "No notifications yet",
+    "noNotificationsOfType": "No {{type}} notifications",
+    "totalNotifications": "{{count}} total notifications",
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} minute ago",
+    "minutesAgo_plural": "{{count}} minutes ago", 
+    "hoursAgo": "{{count}} hour ago",
+    "hoursAgo_plural": "{{count}} hours ago",
+    "daysAgo": "{{count}} day ago", 
+    "daysAgo_plural": "{{count}} days ago",
+    "loading": "Loading notifications...",
+    "signingIn": "Signing in...",
+    "operationSuccessful": "Operation completed successfully",
+    "operationFailed": "Operation failed",
+    "dataUpdated": "Data has been updated",
+    "recordSaved": "Record saved successfully",
+    "recordDeleted": "Record deleted successfully",
+    "importCompleted": "Import completed",
+    "exportCompleted": "Export completed",
+    "systemMaintenance": "System maintenance scheduled",
+    "newUpdate": "New system update available",
+    "backupCompleted": "Backup completed successfully",
+    "lowStock": "Low stock alert",
+    "temperatureAlert": "Temperature alert",
+    "equipmentMaintenance": "Equipment maintenance required"
+  },
+  "test": {
+    "title": "I18n System Test",
+    "description": "Testing internationalization system with Arabic and English support",
+    "current_status": "Current Status",
+    "system_info": "System information and configuration",
+    "current_language": "Current Language",
+    "text_direction": "Text Direction",
+    "missing_keys": "Missing Keys",
+    "i18n_ready": "i18n Ready",
+    "rtl_support": "RTL Support",
+    "auto_detection": "Auto Detection",
+    "translation_tests": "Translation Tests",
+    "key_translations": "Testing key translations across both languages",
+    "expected": "Expected",
+    "rtl_test": "RTL Layout Test",
+    "rtl_description": "Visual test of right-to-left layout capabilities",
+    "form_elements": "Form Elements",
+    "test_button": "Test Button",
+    "navigation": "Navigation",
+    "working": "Working",
+    "controls": "Test Controls",
+    "switch_to_arabic": "Switch to Arabic",
+    "switch_to_english": "Switch to English",
+    "refresh": "Refresh Test"
+  }
+} 

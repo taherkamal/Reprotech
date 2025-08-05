@@ -1,0 +1,341 @@
+"""
+Finance-related database models.
+
+This module contains all models related to financial management including
+invoices, payments, cost centers, service costing, and inter-module integration.
+"""
+
+from datetime import datetime, date
+from decimal import Decimal
+from typing import Optional, List
+from sqlalchemy import (
+    Column, String, Integer, DateTime, Boolean, 
+    ForeignKey, DECIMAL, Date, Text, Enum, Index,
+    UniqueConstraint, CheckConstraint, JSON
+)
+from sqlalchemy.orm import relationship
+from sqlalchemy.dialects.postgresql import UUID
+import uuid
+import enum
+
+from app.core.database import Base
+
+
+class CurrencyCode(str, enum.Enum):
+    """Currency enumeration"""
+    SAR = "SAR"
+    USD = "USD"
+    EUR = "EUR"
+    GBP = "GBP"
+
+
+class PaymentStatus(str, enum.Enum):
+    """Payment status enumeration"""
+    PENDING = "PENDING"
+    PAID = "PAID"
+    PARTIAL = "PARTIAL"
+    OVERDUE = "OVERDUE"
+    CANCELLED = "CANCELLED"
+
+
+class PaymentMethod(str, enum.Enum):
+    """Payment method enumeration"""
+    CASH = "CASH"
+    BANK_TRANSFER = "BANK_TRANSFER"
+    CREDIT_CARD = "CREDIT_CARD"
+    CHEQUE = "CHEQUE"
+    ONLINE = "ONLINE"
+
+
+class InvoiceStatus(str, enum.Enum):
+    """Invoice status enumeration"""
+    DRAFT = "DRAFT"
+    SENT = "SENT"
+    PAID = "PAID"
+    PARTIAL = "PARTIAL"
+    OVERDUE = "OVERDUE"
+    CANCELLED = "CANCELLED"
+
+
+class ModuleSource(str, enum.Enum):
+    """Source module enumeration"""
+    REPRODUCTION = "REPRODUCTION"
+    CLINICAL_HUB = "CLINICAL_HUB"
+    SAMPLE_MANAGEMENT = "SAMPLE_MANAGEMENT"
+    INVENTORY = "INVENTORY"
+    HR = "HR"
+    LABORATORY = "LABORATORY"
+    VETERINARY = "VETERINARY"
+
+
+class AccountType(str, enum.Enum):
+    """Chart of accounts type enumeration"""
+    ASSET = "ASSET"
+    LIABILITY = "LIABILITY"
+    EQUITY = "EQUITY"
+    REVENUE = "REVENUE"
+    EXPENSE = "EXPENSE"
+
+
+class ServiceType(str, enum.Enum):
+    """Service type enumeration"""
+    IVF = "IVF"
+    OPU = "OPU"
+    EMBRYO_TRANSFER = "EMBRYO_TRANSFER"
+    ULTRASOUND = "ULTRASOUND"
+    CLINICAL_EXAM = "CLINICAL_EXAM"
+    SAMPLE_COLLECTION = "SAMPLE_COLLECTION"
+    SAMPLE_PROCESSING = "SAMPLE_PROCESSING"
+    LABORATORY_TEST = "LABORATORY_TEST"
+    CONSULTATION = "CONSULTATION"
+    OTHER = "OTHER"
+
+
+# Chart of Accounts
+class ChartOfAccounts(Base):
+    """Chart of accounts model"""
+    __tablename__ = "chart_of_accounts"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    account_code = Column(String(50), unique=True, nullable=False, index=True)
+    account_name = Column(String(200), nullable=False)
+    account_type = Column(Enum(AccountType), nullable=False)
+    parent_account_id = Column(UUID(as_uuid=True), ForeignKey("chart_of_accounts.id"), nullable=True)
+    description = Column(Text)
+    is_active = Column(Boolean, default=True)
+    
+    # Balance tracking
+    current_balance = Column(DECIMAL(15, 2), default=0)
+    
+    # Relationships
+    parent_account = relationship("ChartOfAccounts", remote_side=[id])
+    sub_accounts = relationship("ChartOfAccounts", back_populates="parent_account")
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+
+
+# Cost Centers
+class CostCenter(Base):
+    """Cost center model for departmental accounting"""
+    __tablename__ = "cost_centers"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    code = Column(String(50), unique=True, nullable=False, index=True)
+    name = Column(String(200), nullable=False)
+    description = Column(Text)
+    department = Column(String(100))
+    manager_id = Column(UUID(as_uuid=True), nullable=True)  # Reference to user
+    
+    # Budget information
+    annual_budget = Column(DECIMAL(15, 2), default=0)
+    current_spent = Column(DECIMAL(15, 2), default=0)
+    
+    # Module associations
+    associated_modules = Column(JSON)  # List of modules using this cost center
+    
+    is_active = Column(Boolean, default=True)
+    
+    # Relationships
+    service_costs = relationship("ServiceCost", back_populates="cost_center")
+    invoices = relationship("Invoice", back_populates="cost_center")
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+
+
+# Service Costs
+class ServiceCost(Base):
+    """Service cost model for pricing different services"""
+    __tablename__ = "service_costs"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    service_code = Column(String(50), unique=True, nullable=False, index=True)
+    service_name = Column(String(200), nullable=False)
+    service_type = Column(Enum(ServiceType), nullable=False)
+    
+    # Pricing
+    base_cost = Column(DECIMAL(10, 2), nullable=False)
+    markup_percentage = Column(DECIMAL(5, 2), default=0)
+    final_price = Column(DECIMAL(10, 2), nullable=False)
+    currency = Column(Enum(CurrencyCode), default=CurrencyCode.SAR)
+    
+    # Cost center assignment
+    cost_center_id = Column(UUID(as_uuid=True), ForeignKey("cost_centers.id"))
+    
+    # Module source
+    source_module = Column(Enum(ModuleSource))
+    
+    # Additional details
+    description = Column(Text)
+    unit_of_measure = Column(String(50), default="Service")
+    estimated_duration_minutes = Column(Integer)
+    
+    # Species-specific pricing
+    species_multipliers = Column(JSON)  # {"BOVINE": 1.0, "EQUINE": 1.5, etc.}
+    
+    is_active = Column(Boolean, default=True)
+    
+    # Relationships
+    cost_center = relationship("CostCenter", back_populates="service_costs")
+    invoice_lines = relationship("InvoiceLine", back_populates="service")
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+
+
+# Invoices
+class Invoice(Base):
+    """Invoice model"""
+    __tablename__ = "invoices"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    invoice_number = Column(String(50), unique=True, nullable=False, index=True)
+    
+    # Customer information
+    customer_id = Column(UUID(as_uuid=True), ForeignKey("customers.id"), nullable=False)
+    
+    # Invoice details
+    invoice_date = Column(Date, nullable=False)
+    due_date = Column(Date, nullable=False)
+    status = Column(Enum(InvoiceStatus), default=InvoiceStatus.DRAFT)
+    
+    # Financial details
+    subtotal = Column(DECIMAL(15, 2), nullable=False)
+    tax_amount = Column(DECIMAL(15, 2), default=0)
+    discount_amount = Column(DECIMAL(15, 2), default=0)
+    total_amount = Column(DECIMAL(15, 2), nullable=False)
+    currency = Column(Enum(CurrencyCode), default=CurrencyCode.SAR)
+    
+    # Cost center assignment
+    cost_center_id = Column(UUID(as_uuid=True), ForeignKey("cost_centers.id"))
+    
+    # Module integration
+    source_module = Column(Enum(ModuleSource))
+    source_reference_id = Column(String(100))  # Reference to source module record
+    
+    # Additional details
+    notes = Column(Text)
+    terms_and_conditions = Column(Text)
+    
+    # Payment tracking
+    paid_amount = Column(DECIMAL(15, 2), default=0)
+    
+    # Relationships
+    customer = relationship("Customer", back_populates="invoices")
+    cost_center = relationship("CostCenter", back_populates="invoices")
+    lines = relationship("InvoiceLine", back_populates="invoice", cascade="all, delete-orphan")
+    payments = relationship("Payment", back_populates="invoice")
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+    created_by = Column(String(100))
+
+
+# Invoice Lines
+class InvoiceLine(Base):
+    """Invoice line items"""
+    __tablename__ = "invoice_lines"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    invoice_id = Column(UUID(as_uuid=True), ForeignKey("invoices.id"), nullable=False)
+    service_id = Column(UUID(as_uuid=True), ForeignKey("service_costs.id"))
+    
+    # Line details
+    description = Column(String(500), nullable=False)
+    quantity = Column(DECIMAL(10, 3), default=1)
+    unit_price = Column(DECIMAL(10, 2), nullable=False)
+    line_total = Column(DECIMAL(15, 2), nullable=False)
+    
+    # Module reference
+    source_module = Column(Enum(ModuleSource))
+    source_reference_id = Column(String(100))
+    animal_id = Column(UUID(as_uuid=True), ForeignKey("animals.id"), nullable=True)
+    
+    # Relationships
+    invoice = relationship("Invoice", back_populates="lines")
+    service = relationship("ServiceCost", back_populates="invoice_lines")
+    animal = relationship("Animal")
+
+
+# Payments
+class Payment(Base):
+    """Payment model"""
+    __tablename__ = "payments"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    payment_number = Column(String(50), unique=True, nullable=False, index=True)
+    
+    # Invoice reference
+    invoice_id = Column(UUID(as_uuid=True), ForeignKey("invoices.id"), nullable=False)
+    
+    # Payment details
+    payment_date = Column(Date, nullable=False)
+    amount = Column(DECIMAL(15, 2), nullable=False)
+    payment_method = Column(Enum(PaymentMethod), nullable=False)
+    status = Column(Enum(PaymentStatus), default=PaymentStatus.PENDING)
+    
+    # Payment details
+    reference_number = Column(String(100))
+    bank_account = Column(String(100))
+    notes = Column(Text)
+    
+    # Relationships
+    invoice = relationship("Invoice", back_populates="payments")
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+    created_by = Column(String(100))
+
+
+# Module Integration Configuration
+class ModuleIntegration(Base):
+    """Module integration configuration"""
+    __tablename__ = "module_integrations"
+    
+    id = Column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    module_source = Column(Enum(ModuleSource), unique=True, nullable=False)
+    
+    # Integration settings
+    is_enabled = Column(Boolean, default=False)
+    auto_create_invoices = Column(Boolean, default=False)
+    default_cost_center_id = Column(UUID(as_uuid=True), ForeignKey("cost_centers.id"))
+    
+    # Configuration
+    configuration = Column(JSON)  # Module-specific configuration
+    service_mappings = Column(JSON)  # Map module services to finance services
+    
+    # Sync tracking
+    last_sync_at = Column(DateTime)
+    sync_status = Column(String(50), default="DISCONNECTED")
+    
+    # Relationships
+    default_cost_center = relationship("CostCenter")
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+
+
+# Update the existing Customer model to include finance relationships
+# (This would be added to the existing customer.py file)
+"""
+Add to customer.py:
+
+# Finance relationships (add to Customer model)
+invoices = relationship("Invoice", back_populates="customer")
+"""
+
+# Update the existing Animal model to include finance relationships  
+# (This would be added to the existing animal.py file)
+"""
+Add to animal.py:
+
+# Finance relationships (add to Animal model)
+invoice_lines = relationship("InvoiceLine", back_populates="animal")
+""" 

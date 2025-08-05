@@ -1,0 +1,850 @@
+{
+  "common": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "register": "التسجيل",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "create": "إنشاء",
+    "update": "تحديث",
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "import": "استيراد",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "warning": "تحذير",
+    "info": "معلومات",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "back": "السابق",
+    "next": "التالي",
+    "previous": "السابق",
+    "close": "إغلاق",
+    "open": "فتح",
+    "view": "عرض",
+    "details": "التفاصيل",
+    "settings": "الإعدادات",
+    "dashboard": "لوحة التحكم",
+    "profile": "الملف الشخصي",
+    "help": "مساعدة",
+    "support": "الدعم",
+    "about": "حول",
+    "contact": "اتصل بنا",
+    "language": "اللغة",
+    "direction": "الاتجاه",
+    "english": "English",
+    "arabic": "العربية",
+    "theme": "المظهر",
+    "dark": "داكن",
+    "light": "فاتح",
+    "refresh": "تحديث",
+    "print": "طباعة",
+    "download": "تحميل",
+    "upload": "رفع",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "select": "اختيار",
+    "all": "الكل",
+    "none": "لا شيء",
+    "date": "التاريخ",
+    "time": "الوقت",
+    "status": "الحالة",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "name": "الاسم",
+    "description": "الوصف",
+    "notes": "ملاحظات",
+    "actions": "الإجراءات"
+  },
+  "auth": {
+    "login": {
+      "title": "تسجيل الدخول إلى ريبروتك",
+      "subtitle": "منصة التكنولوجيا الحيوية البيطرية",
+      "email": "عنوان البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "rememberMe": "تذكرني",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "loginButton": "دخول",
+      "noAccount": "ليس لديك حساب؟",
+      "signUp": "سجل هنا",
+      "invalidCredentials": "بريد إلكتروني أو كلمة مرور غير صحيحة",
+      "loginSuccess": "تم تسجيل الدخول بنجاح",
+      "loginError": "فشل في تسجيل الدخول"
+    },
+    "register": {
+      "title": "إنشاء حساب",
+      "subtitle": "انضم إلى منصة ريبروتك",
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "email": "عنوان البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "role": "الدور",
+      "registerButton": "إنشاء حساب",
+      "hasAccount": "لديك حساب بالفعل؟",
+      "signIn": "سجل الدخول هنا",
+      "passwordMismatch": "كلمات المرور غير متطابقة",
+      "registerSuccess": "تم إنشاء الحساب بنجاح",
+      "registerError": "فشل في التسجيل"
+    },
+    "roles": {
+      "admin": "مدير النظام",
+      "veterinarian": "طبيب بيطري",
+      "technician": "فني مختبر",
+      "manager": "مدير المختبر",
+      "viewer": "مشاهد"
+    }
+  },
+  "navigation": {
+    "dashboard": "لوحة التحكم",
+    "animalManagement": "إدارة الحيوانات",
+    "reproduction": "التكاثر",
+    "clinicalLab": "السريرية والمختبر",
+    "genomicsIntelligence": "الجينوميات والذكاء",
+    "researchStudies": "البحوث والدراسات",
+    "customerCRM": "العملاء وإدارة العلاقات",
+    "financeCostCenters": "المالية ومراكز التكلفة",
+    "inventoryManagement": "إدارة المخزون",
+    "biobankSamples": "البنك الحيوي والعينات",
+    "humanResources": "الموارد البشرية",
+    "tenderManagement": "إدارة المناقصات",
+    "developerTools": "أدوات التطوير"
+  },
+  "workflows": {
+    "commandCenter": "مركز القيادة",
+    "animalLifecycle": "دورة حياة الحيوانات",
+    "reproduction": {
+      "title": "سير عمل التكاثر",
+      "calendar": "تقويم التكاثر",
+      "breeding": "برامج التزاوج",
+      "ultrasound": "مراقبة الموجات فوق الصوتية",
+      "opu": "جمع البويضات",
+      "fertilization": "مختبر التخصيب",
+      "flushing": "غسيل الأجنة",
+      "embryoTransfer": "نقل الأجنة",
+      "intelligence": "ذكاء التكاثر"
+    },
+    "laboratory": "عمليات المختبر",
+    "genetics": "الذكاء الجيني",
+    "business": "العمليات التجارية",
+    "supply": "سلسلة التوريد",
+    "research": "البحث والتطوير"
+  },
+  "modules": {
+    "dashboard": {
+      "analytics": "لوحة تحليلات البيانات",
+      "analyticsDesc": "تحليلات وتقارير شاملة",
+      "monitoring": "المراقبة في الوقت الفعلي",
+      "monitoringDesc": "مراقبة النظام المباشرة والتنبيهات",
+      "analyticsFeatures": {
+        "performance": "مؤشرات الأداء الفوري",
+        "breeding": "تحليل معدل نجاح التربية",
+        "labEfficiency": "تتبع كفاءة المختبر",
+        "geneticDiversity": "مراقبة التنوع الجيني",
+        "customerSatisfaction": "رؤى رضا العملاء",
+        "financial": "تقارير الأداء المالي",
+        "predictive": "تحليلات تنبؤية",
+        "customDashboard": "إنشاء لوحة تحكم مخصصة"
+      },
+      "metrics": {
+        "totalAnimals": "إجمالي الحيوانات",
+        "animalsChange": "+12 هذا الشهر",
+        "successRate": "معدل النجاح",
+        "successChange": "+2.1% هذا الشهر",
+        "labTests": "اختبارات المختبر",
+        "labChange": "+156 هذا الأسبوع",
+        "activeProjects": "المشاريع النشطة",
+        "projectsChange": "+5 هذا الأسبوع"
+      },
+      "charts": {
+        "breedingTrends": "اتجاهات نجاح التربية",
+        "chartPlaceholder": "سيظهر الرسم البياني هنا",
+        "geneticDiversity": "التنوع الجيني",
+        "geneticPlaceholder": "رسوم تحليل الجينات"
+      },
+      "actions": {
+        "createReport": "إنشاء تقرير",
+        "importData": "استيراد بيانات"
+      },
+      "recentActivities": {
+        "title": "الأنشطة الأخيرة",
+        "noActivities": "لا توجد أنشطة حديثة",
+        "loadingActivities": "جاري تحميل الأنشطة...",
+        "viewAll": "عرض جميع الأنشطة"
+      },
+      "systemAlerts": {
+        "title": "تنبيهات النظام",
+        "noAlerts": "لا توجد تنبيهات نظام",
+        "loadingAlerts": "جاري تحميل التنبيهات...",
+        "dismissAlert": "إخفاء التنبيه",
+        "viewAll": "عرض جميع التنبيهات",
+        "levels": {
+          "high": "أولوية عالية",
+          "medium": "أولوية متوسطة",
+          "low": "أولوية منخفضة"
+        }
+      },
+      "autoTranslation": {
+        "enabled": "الترجمة التلقائية مفعلة",
+        "disabled": "الترجمة التلقائية معطلة",
+        "translating": "جاري ترجمة المحتوى...",
+        "translationFailed": "فشلت الترجمة، عرض النص الأصلي",
+        "cacheStats": "ذاكرة التخزين المؤقت للترجمة تحتوي على {{count}} مدخل"
+      }
+    },
+    "animals": {
+      "title": "قاعدة بيانات الحيوانات",
+      "subtitle": "الأساس البياني الأساسي لجميع سير العمل والوحدات",
+      "addAnimal": "إضافة حيوان",
+      "editAnimal": "تعديل الحيوان",
+      "viewAnimal": "عرض الحيوان",
+      "deleteAnimal": "حذف الحيوان",
+      "exportCSV": "تصدير CSV",
+      "import": "استيراد",
+      "manageIDs": "إدارة المعرفات",
+      "searchPlaceholder": "البحث في الحيوانات بالمعرف أو الاسم أو الشريحة الإلكترونية أو العميل أو الرقم الداخلي...",
+      "filters": "المرشحات",
+      "clear": "مسح",
+      "clearSelection": "مسح التحديد",
+      "exportSelected": "تصدير المحدد",
+      "bulkEdit": "تعديل مجمع",
+      "deleteConfirmation": "هل أنت متأكد من أنك تريد حذف هذا الحيوان؟",
+      "stats": {
+        "totalAnimals": "إجمالي الحيوانات",
+        "active": "نشط",
+        "withInternalNumber": "مع رقم داخلي",
+        "inWorkflows": "في سير العمل",
+        "withGenomicData": "مع بيانات جينومية",
+        "recentlyAdded": "مضاف حديثاً"
+      },
+      "filters": {
+        "species": "النوع",
+        "allSpecies": "جميع الأنواع",
+        "role": "الدور",
+        "allRoles": "جميع الأدوار",
+        "status": "الحالة",
+        "allStatuses": "جميع الحالات",
+        "hasInternalNumber": "له رقم داخلي",
+        "inWorkflow": "في سير العمل"
+      },
+      "table": {
+        "animal": "الحيوان",
+        "roles": "الأدوار",
+        "internalNumber": "الرقم الداخلي",
+        "status": "الحالة",
+        "activity": "النشاط",
+        "workflow": "سير العمل",
+        "actions": "الإجراءات",
+        "noNumber": "لا يوجد رقم",
+        "noWorkflow": "لا يوجد سير عمل"
+      },
+      "pagination": {
+        "showing": "عرض",
+        "to": "إلى",
+        "of": "من",
+        "animals": "حيوان",
+        "previous": "السابق",
+        "next": "التالي"
+      },
+      "selection": {
+        "selected": "محدد",
+        "animal": "حيوان",
+        "animals": "حيوانات"
+      },
+      "species": {
+        "CAMEL": "الجمل",
+        "BOVINE": "البقري",
+        "EQUINE": "الخيول",
+        "OVINE": "الأغنام",
+        "CAPRINE": "الماعز",
+        "POULTRY": "الدواجن"
+      },
+      "status": {
+        "ACTIVE": "نشط",
+        "INACTIVE": "غير نشط",
+        "QUARANTINE": "حجر صحي",
+        "SOLD": "مباع",
+        "DECEASED": "نافق",
+        "TRANSFERRED": "منقول"
+      },
+      "roles": {
+        "DONOR": "مانح",
+        "RECIPIENT": "مستقبل",
+        "BREEDING_MALE": "ذكر تناسل",
+        "BREEDING_FEMALE": "أنثى تناسل",
+        "RESEARCH": "بحث",
+        "CONTROL": "مراقبة",
+        "PRODUCTION": "إنتاج"
+      },
+      "activities": {
+        "ultrasound": "الموجات فوق الصوتية",
+        "embryoTransfer": "نقل الأجنة",
+        "breeding": "التزاوج",
+        "labResults": "نتائج المختبر",
+        "vaccinations": "التطعيمات",
+        "phenotype": "النمط الظاهري",
+        "internalMedicine": "الطب الباطني",
+        "flushing": "الغسيل",
+        "semenCollection": "جمع السائل المنوي"
+      },
+      "messages": {
+        "loadingAnimals": "جاري تحميل الحيوانات...",
+        "noAnimalsFound": "لم يتم العثور على حيوانات",
+        "errorLoadingAnimals": "خطأ في تحميل الحيوانات",
+        "animalSaved": "تم حفظ الحيوان بنجاح",
+        "animalDeleted": "تم حذف الحيوان بنجاح",
+        "importSuccessful": "تم الاستيراد بنجاح",
+        "exportSuccessful": "تم التصدير بنجاح"
+      },
+      "tooltips": {
+        "copyAnimalID": "انقر لنسخ معرف الحيوان",
+        "viewProfile": "عرض الملف الشخصي التفصيلي",
+        "editAnimal": "تعديل معلومات الحيوان",
+        "deleteAnimal": "حذف هذا الحيوان",
+        "hasWarnings": "هذا الحيوان لديه تحذيرات"
+      }
+    },
+    "phenotype": {
+      "title": "تحليل الظاهرة الوراثية",
+      "subtitle": "بيانات وتحليل الظواهر الوراثية"
+    },
+    "vaccinations": {
+      "title": "التطعيمات",
+      "subtitle": "سجلات وجداول التطعيمات"
+    },
+    "media": {
+      "title": "تحضير الوسائط",
+      "subtitle": "إدارة وسائط المختبر والمحاليل",
+      "dashboard": "لوحة التحكم",
+      "preparation": "تحضير الوسائط",
+      "selector": "محدد الوسائط",
+      "builder": "منشئ الوسائط المتعددة",
+      "master": "رئيس الوسائط",
+      "fields": {
+        "batchId": "معرف الدفعة",
+        "mediaType": "نوع الوسط",
+        "volume": "الحجم",
+        "concentration": "التركيز",
+        "pH": "مستوى الحموضة",
+        "osmolality": "الضغط الأسموزي",
+        "sterility": "حالة التعقيم",
+        "expiryDate": "تاريخ الانتهاء",
+        "qualityControl": "مراقبة الجودة",
+        "approvalStatus": "حالة الموافقة"
+      },
+      "types": {
+        "cultureMedium": "وسط الزراعة",
+        "washingMedium": "وسط الغسيل",
+        "maturationMedium": "وسط النضج",
+        "fertilizationMedium": "وسط الإخصاب",
+        "developmentMedium": "وسط النمو"
+      },
+      "status": {
+        "preparing": "قيد التحضير",
+        "ready": "جاهز",
+        "inUse": "قيد الاستخدام",
+        "expired": "منتهي الصلاحية",
+        "approved": "موافق عليه",
+        "rejected": "مرفوض"
+      }
+    },
+    "clinical": {
+      "title": "المركز السريري",
+      "subtitle": "إدارة سير العمل السريري المركزي",
+      "workflowTemplates": "قوالب سير العمل",
+      "clinicalHistory": "التاريخ السريري",
+      "todaysTasks": "مهام اليوم",
+      "activeWorkflows": "سير العمل النشط",
+      "performance": "تحليلات الأداء"
+    },
+    "reproduction": {
+      "title": "مركز التكاثر",
+      "subtitle": "إدارة شاملة لسير العمل التكاثري والتحليلات",
+      "calendar": "تقويم التكاثر",
+      "calendarDesc": "تقويم موحد لأنشطة التكاثر",
+      "integrationHub": "مركز التكامل",
+      "integrationHubDesc": "إدارة سير العمل الموحد وتحليلات عبر الوحدات",
+      "ultrasound": "الموجات فوق الصوتية",
+      "ultrasoundDesc": "فحوصات الموجات فوق الصوتية ومراقبة التكاثر",
+      "breeding": "التزاوج",
+      "breedingDesc": "برامج التزاوج والوراثة",
+      "opu": "سحب البويضات",
+      "opuDesc": "جلسات سحب البويضات وجمع الخلايا البيضية",
+      "embryoDetail": "تفاصيل الأجنة",
+      "embryoDetailDesc": "تتبع وتقييم جودة الأجنة الشامل",
+      "flushing": "الغسيل",
+      "flushingDesc": "إجراءات غسيل الأجنة",
+      "embryoTransfer": "نقل الأجنة",
+      "embryoTransferDesc": "إدارة نقل الأجنة",
+      "semenManagement": "إدارة السائل المنوي",
+      "semenManagementDesc": "جمع وتحليل السائل المنوي",
+      "fertilization": "التخصيب",
+      "fertilizationDesc": "إدارة التخصيب المعملي والحقن المجهري",
+      "reproductionHub": "مركز التكاثر",
+      "reproductionHubDesc": "الذكاء والتحكم المركزي لإدارة التكاثر"
+    },
+    "laboratory": {
+      "title": "إدارة المختبر",
+      "subtitle": "عمليات المختبر الكاملة",
+      "sampleManagement": "إدارة العينات",
+      "qualityControl": "مراقبة الجودة",
+      "equipmentMonitoring": "مراقبة المعدات",
+      "resultAnalysis": "تحليل النتائج"
+    },
+    "inventory": {
+      "title": "إدارة المخزون",
+      "subtitle": "إدارة المخزون وسلسلة التوريد",
+      "items": "العناصر",
+      "batches": "الدفعات",
+      "movements": "الحركات",
+      "locations": "مواقع التخزين",
+      "orders": "أوامر الشراء",
+      "alerts": "تنبيهات الحد الأدنى"
+    },
+    "finance": {
+      "title": "الإدارة المالية",
+      "subtitle": "العمليات المالية والتقارير",
+      "invoicing": "الفوترة",
+      "payments": "المدفوعات",
+      "reports": "التقارير المالية",
+      "budgeting": "إدارة الميزانية"
+    },
+    "hr": {
+      "title": "الموارد البشرية",
+      "subtitle": "إدارة الموارد البشرية وكشوف المرتبات",
+      "employees": "الموظفين",
+      "attendance": "الحضور",
+      "payroll": "كشوف المرتبات",
+      "benefits": "المزايا",
+      "compliance": "الامتثال السعودي"
+    },
+    "clinicalLab": {
+      "title": "السريري والمختبر",
+      "subtitle": "إدارة مركزية للسريري والمختبر",
+      "internalMedicine": "الطب الباطني",
+      "internalMedicineDesc": "الطب الباطني والتشخيص",
+      "clinicalManagement": "الإدارة السريرية",
+      "clinicalManagementDesc": "إدارة سير العمل السريري",
+      "clinicalScheduling": "الجدولة السريرية",
+      "clinicalSchedulingDesc": "جدولة المواعيد والإجراءات",
+      "laboratory": "المختبر",
+      "laboratoryDesc": "إدارة المختبر والاختبارات",
+      "labResults": "نتائج المختبر",
+      "labResultsDesc": "نتائج وتحليل المختبر",
+      "mediaPreparation": "تحضير الوسائط",
+      "mediaPreparationDesc": "إدارة تركيبات الوسائط وإعداد الدفعات ومراقبة الجودة",
+      "mediaMaster": "وسائط رئيسية",
+      "mediaMasterDesc": "تعريف تركيبات الوسائط والمواصفات الكيميائية",
+      "mediaStock": "متتبع مخزون الوسائط",
+      "mediaStockDesc": "تتبع المخزون وتسجيل الاستهلاك وإدارة التخزين",
+      "mediaSelectorDemo": "عرض منتقي الوسائط",
+      "mediaSelectorDemoDesc": "مكون اختيار الوسائط القابل للإعادة الاستخدام للتكامل مع الإجراءات",
+      "mediaDashboard": "لوحة تحكم الوسائط",
+      "mediaDashboardDesc": "لوحة تحكم شاملة مع التنبيهات والإحصائيات والتحليلات",
+      "mediaAuditLog": "سجل تدقيق الوسائط",
+      "mediaAuditLogDesc": "سجل تدقيق كامل لدورة حياة الوسائط وتتبع الاستخدام",
+      "multiMediaBuilder": "منشئ الوسائط المتعددة",
+      "multiMediaBuilderDesc": "إنشاء تركيبات الوسائط الطبقية مع الوسائط الأساسية والتركيبات الفرعية",
+      "mediaPerformanceAnalytics": "تحليلات أداء الوسائط",
+      "mediaPerformanceAnalyticsDesc": "تتبع كيفية تأثير دفعات الوسائط على نتائج التكاثر وتطور الأجنة"
+    },
+    "genomics": {
+      "aiAnalytics": "التحليلات والذكاء الاصطناعي",
+      "aiAnalyticsDesc": "تحليلات تنبؤية مدعومة بالذكاء الاصطناعي ورؤى التعلم الآلي",
+      "snpAnalysis": "تحليل الطفرات الوراثية",
+      "snpAnalysisDesc": "تحليل الطفرات الوراثية أحادية النوكليوتيد",
+      "beadchipMappings": "خرائط الرقاقة الحيوية",
+      "beadchipMappingsDesc": "خرائط وبيانات مصفوفة الرقاقة الحيوية",
+      "genomicIntelligence": "الذكاء الجيني",
+      "genomicIntelligenceDesc": "تحليل جيني مدعوم بالذكاء الاصطناعي",
+      "dataIntegration": "تكامل البيانات",
+      "dataIntegrationDesc": "تكامل وتنسيق البيانات"
+    },
+    "research": {
+      "management": "إدارة البحوث",
+      "managementDesc": "إدارة دورة حياة البحوث الشاملة"
+          },
+      "crm": {
+        "title": "نظام إدارة العلاقات المتقدم",
+        "subtitle": "إدارة شاملة لعلاقات العملاء في التكنولوجيا البيولوجية البيطرية",
+        "customers": "العملاء",
+        "customersDesc": "إدارة علاقات العملاء",
+      "addCustomer": "إضافة عميل",
+      "export": "تصدير",
+      "tabs": {
+        "customers": "إدارة العملاء",
+        "customersDesc": "إدارة ملفات العملاء والعلاقات",
+        "documents": "مركز المستندات",
+        "documentsDesc": "إدارة المستندات المركزية",
+        "portal": "بوابة العملاء",
+        "portalDesc": "بوابة الخدمة الذاتية للعملاء",
+        "analytics": "التحليلات والتقارير",
+        "analyticsDesc": "تحليلات وتقارير العملاء",
+        "invoices": "الإدارة المالية",
+        "invoicesDesc": "الفواتير وتتبع المدفوعات",
+        "contracts": "إدارة العقود",
+        "contractsDesc": "إدارة دورة حياة العقود",
+        "integration": "تكامل الوحدات",
+        "integrationDesc": "التكامل عبر الوحدات"
+      },
+      "stats": {
+        "total": "الإجمالي",
+        "active": "نشط",
+        "premium": "مميز",
+        "revenue": "الإيرادات",
+        "avgAnimals": "متوسط الحيوانات",
+        "newThisMonth": "الجديد هذا الشهر"
+      },
+      "search": {
+        "placeholder": "البحث عن العملاء...",
+        "filters": "المرشحات",
+        "allCategories": "جميع الفئات",
+        "allStatuses": "جميع الحالات",
+        "allRegions": "جميع المناطق"
+      },
+      "categories": {
+        "standard": "عادي",
+        "premium": "مميز",
+        "vip": "كبار الشخصيات",
+        "research": "بحثي"
+      },
+      "statuses": {
+        "active": "نشط",
+        "inactive": "غير نشط",
+        "suspended": "معلق"
+      },
+      "regions": {
+        "riyadh": "الرياض",
+        "dubai": "دبي",
+        "abuDhabi": "أبو ظبي",
+        "dammam": "الدمام",
+        "jeddah": "جدة",
+        "medina": "المدينة المنورة",
+        "tabuk": "تبوك",
+        "alKhobar": "الخبر",
+        "taif": "الطائف"
+      },
+      "table": {
+        "select": "اختيار",
+        "customer": "العميل",
+        "contact": "الاتصال",
+        "category": "الفئة",
+        "animals": "الحيوانات",
+        "revenue": "الإيرادات",
+        "status": "الحالة",
+        "actions": "الإجراءات",
+        "selectAll": "اختيار الكل"
+      },
+      "actions": {
+        "view": "عرض",
+        "edit": "تحرير",
+        "delete": "حذف",
+        "selected": "محدد",
+        "bulkDelete": "حذف"
+      },
+      "pagination": {
+        "showing": "عرض",
+        "to": "إلى",
+        "of": "من",
+        "results": "نتائج",
+        "page": "الصفحة",
+        "previous": "السابق",
+        "next": "التالي"
+      },
+      "loading": {
+        "customers": "تحميل العملاء..."
+      },
+      "messages": {
+        "deleteConfirmation": "حذف {{count}} عميل محدد؟",
+        "noCustomers": "لم يتم العثور على عملاء",
+        "errorLoading": "خطأ في تحميل العملاء"
+      },
+      "documentCenter": {
+        "title": "مركز إدارة المستندات",
+        "description": "مستودع مركزي للمستندات مع إدارة الإصدارات والأمان وميزات التعاون",
+        "communications": "الاتصالات",
+        "communicationsDesc": "رسائل، بريد إلكتروني، محاضر الاجتماعات",
+        "contractsLegal": "العقود والشؤون القانونية",
+        "contractsLegalDesc": "الاتفاقيات، اتفاقيات السرية، مستندات الامتثال",
+        "technicalReports": "التقارير الفنية",
+        "technicalReportsDesc": "نتائج التحليل، التقارير الجينية"
+      },
+      "customerPortal": {
+        "title": "لوحة بوابة العملاء",
+        "description": "بوابة آمنة للخدمة الذاتية للعملاء مع المصادقة متعددة العوامل",
+        "secureAccess": "الوصول الآمن",
+        "secureAccessDesc": "المصادقة متعددة العوامل، أذونات قائمة على الأدوار",
+        "mobileResponsive": "متجاوب مع الهاتف المحمول",
+        "mobileResponsiveDesc": "محسن لأجهزة سطح المكتب والأجهزة اللوحية والهواتف المحمولة"
+      },
+      "analyticsReports": {
+        "title": "التحليلات والتقارير المتقدمة",
+        "description": "تحليلات شاملة مع تقارير قابلة للتخصيص وتصور البيانات",
+        "activityAnalytics": "تحليلات النشاط",
+        "activityAnalyticsDesc": "تتبع التفاعل، درجات المشاركة",
+        "financialAnalytics": "التحليلات المالية",
+        "financialAnalyticsDesc": "اتجاهات الإيرادات، تحليل الربحية",
+        "reproductiveMetrics": "مقاييس التكاثر",
+        "reproductiveMetricsDesc": "معدلات النجاح، اتجاهات الجودة",
+        "customReports": "التقارير المخصصة",
+        "customReportsDesc": "تصدير PDF/Excel، تقارير مجدولة"
+      },
+      "financialManagement": {
+        "title": "الإدارة المالية والفوترة",
+        "description": "إدارة دورة حياة الفواتير الكاملة مع تتبع المدفوعات والتحليلات المالية",
+        "invoiceManagement": "إدارة الفواتير",
+        "invoiceManagementDesc": "الإنشاء، الموافقة، تتبع التسليم",
+        "paymentProcessing": "معالجة المدفوعات",
+        "paymentProcessingDesc": "طرق دفع متعددة، تذكيرات آلية",
+        "financialAnalytics": "التحليلات المالية",
+        "financialAnalyticsDesc": "التدفق النقدي، تقارير الاستحقاق، الربحية"
+      },
+      "contractManagement": {
+        "title": "إدارة دورة حياة العقود",
+        "description": "إدارة العقود من النهاية إلى النهاية مع سير العمل الآلي وتتبع الامتثال",
+        "creationApproval": "الإنشاء والموافقة",
+        "creationApprovalDesc": "إنشاء قائم على النماذج، موافقة سير العمل",
+        "versionControl": "إدارة الإصدارات",
+        "versionControlDesc": "تتبع التعديلات، إدارة التاريخ",
+        "automatedAlerts": "التنبيهات الآلية",
+        "automatedAlertsDesc": "تحذيرات انتهاء الصلاحية، تذكيرات التجديد",
+        "performanceTracking": "تتبع الأداء",
+        "performanceTrackingDesc": "مراقبة الامتثال، مقاييس الأداء الرئيسية"
+      },
+      "moduleIntegration": {
+        "title": "مركز التكامل عبر الوحدات",
+        "description": "تكامل سلس مع جميع وحدات Reprotech لإدارة البيانات الموحدة",
+        "animalManagement": "إدارة الحيوانات",
+        "animalManagementItems": [
+          "تتبع الملكية",
+          "تكامل السجلات الصحية",
+          "مزامنة بيانات الأداء"
+        ],
+        "reproductionHub": "مركز التكاثر",
+        "reproductionHubItems": [
+          "تتبع تاريخ الخدمة",
+          "تكامل البيانات الجينية",
+          "تحليلات معدل النجاح"
+        ],
+        "inventoryFinance": "المخزون والمالية",
+        "inventoryFinanceItems": [
+          "استخدام الموارد",
+          "تخصيص التكلفة",
+          "علاقات الموردين"
+        ]
+      }
+    },
+    "finance": {
+      "management": "إدارة المالية",
+      "managementDesc": "إدارة مالية شاملة مع تحليل مراكز التكلفة"
+    },
+    "inventory": {
+      "control": "مراقبة المخزون",
+      "controlDesc": "نظام إدارة المخزون والمخزون الكامل",
+      "moduleIntegration": "تكامل الوحدات",
+      "moduleIntegrationDesc": "التكامل عبر الوحدات وإدارة مجموعات الإجراءات",
+      "biobankIntegration": "تكامل البنك الحيوي",
+      "biobankIntegrationDesc": "إدارة خزانات النيتروجين السائل وتتبع عينات البنك الحيوي",
+      "procurementManagement": "إدارة المشتريات",
+      "procurementManagementDesc": "إدارة الموردين وأتمتة أوامر الشراء",
+      "analytics": "تحليلات المخزون",
+      "analyticsDesc": "تحليلات مدعومة بالذكاء الاصطناعي ورؤى تنبؤية"
+    },
+    "biobank": {
+      "sampleManagement": "إدارة العينات",
+      "sampleManagementDesc": "تتبع وإدارة العينات البيولوجية الشاملة",
+      "biobank": "البنك الحيوي",
+      "biobankDesc": "إدارة عينات البنك الحيوي"
+    },
+    "hr": {
+      "management": "إدارة الموارد البشرية",
+      "managementDesc": "إدارة الموظفين والحضور وتتبع الإجازات"
+    },
+    "tender": {
+      "management": "إدارة المناقصات",
+      "managementDesc": "نظام إدارة المناقصات الحكومية والمؤسسية"
+    },
+    "developer": {
+      "systemIntegrityValidator": "مدقق سلامة النظام",
+      "systemIntegrityValidatorDesc": "التحقق الشامل من جميع وحدات تحضير الوسائط الثماني للجاهزية للإنتاج"
+    }
+  },
+  "dashboard": {
+    "welcome": "مرحباً بك في ريبروتك",
+    "overview": "نظرة عامة على النظام",
+    "quickStats": "إحصائيات سريعة",
+    "recentActivity": "النشاط الأخير",
+    "systemHealth": "صحة النظام",
+    "notifications": "الإشعارات",
+    "shortcuts": "الإجراءات السريعة"
+  },
+  "forms": {
+    "validation": {
+      "required": "هذا الحقل مطلوب",
+      "email": "يرجى إدخال عنوان بريد إلكتروني صحيح",
+      "minLength": "الحد الأدنى {{count}} أحرف مطلوب",
+      "maxLength": "الحد الأقصى {{count}} أحرف مسموح",
+      "numeric": "يرجى إدخال رقم صحيح",
+      "positive": "يجب أن تكون القيمة موجبة",
+      "dateFormat": "يرجى إدخال تاريخ صحيح",
+      "phoneFormat": "يرجى إدخال رقم هاتف صحيح"
+    },
+    "placeholders": {
+      "selectOption": "اختر خياراً...",
+      "searchHere": "ابحث هنا...",
+      "enterText": "أدخل النص...",
+      "selectDate": "اختر التاريخ...",
+      "uploadFile": "رفع ملف..."
+    }
+  },
+  "messages": {
+    "success": {
+      "saved": "تم حفظ البيانات بنجاح",
+      "updated": "تم تحديث البيانات بنجاح",
+      "deleted": "تم حذف البيانات بنجاح",
+      "created": "تم إنشاء البيانات بنجاح",
+      "imported": "تم استيراد البيانات بنجاح",
+      "exported": "تم تصدير البيانات بنجاح"
+    },
+    "error": {
+      "genericError": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+      "networkError": "خطأ في الاتصال بالشبكة",
+      "serverError": "خطأ في الخادم. يرجى الاتصال بالدعم.",
+      "notFound": "المورد غير موجود",
+      "unauthorized": "وصول غير مصرح",
+      "forbidden": "الوصول محظور",
+      "validationError": "يرجى التحقق من بيانات الإدخال"
+    },
+    "confirmation": {
+      "delete": "هل أنت متأكد من أنك تريد حذف هذا العنصر؟",
+      "unsavedChanges": "لديك تغييرات غير محفوظة. هل أنت متأكد من أنك تريد المغادرة؟",
+      "logout": "هل أنت متأكد من أنك تريد تسجيل الخروج؟"
+    }
+  },
+  "settings": {
+    "title": "إعدادات المستخدم",
+    "subtitle": "إدارة تفضيلات حسابك والأمان",
+    "general": "الإعدادات العامة",
+    "security": "إعدادات الأمان",
+    "notifications": "تفضيلات الإشعارات",
+    "language": "اللغة والمنطقة",
+    "theme": "تفضيلات المظهر",
+    "backup": "النسخ الاحتياطي والاستعادة",
+    "tabs": {
+      "profile": "الملف الشخصي",
+      "preferences": "التفضيلات",
+      "password": "كلمة المرور"
+    },
+    "profile": {
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
+      "email": "عنوان البريد الإلكتروني",
+      "updateProfile": "تحديث الملف الشخصي",
+      "profileUpdated": "تم تحديث الملف الشخصي",
+      "updateSuccess": "تم تحديث ملفك الشخصي بنجاح",
+      "updateError": "فشل في تحديث الملف الشخصي. يرجى المحاولة مرة أخرى."
+    },
+    "preferences": {
+      "language": "إعدادات اللغة",
+      "selectLanguage": "اختر اللغة",
+      "currentLanguage": "اللغة الحالية",
+      "theme": "إعدادات المظهر",
+      "lightTheme": "فاتح",
+      "darkTheme": "داكن",
+      "notifications": "تفضيلات الإشعارات",
+      "emailNotifications": "إشعارات البريد الإلكتروني",
+      "pushNotifications": "الإشعارات الفورية",
+      "smsNotifications": "إشعارات الرسائل النصية",
+      "updatePreferences": "تحديث التفضيلات",
+      "preferencesUpdated": "تم تحديث التفضيلات",
+      "updateSuccess": "تم تحديث تفضيلاتك بنجاح",
+      "updateError": "فشل في تحديث التفضيلات. يرجى المحاولة مرة أخرى.",
+      "switchLanguage": "تبديل اللغة",
+      "openLanguageMenu": "فتح قائمة اللغة",
+      "languageChanged": "تم تغيير اللغة بنجاح"
+    },
+    "password": {
+      "changePassword": "تغيير كلمة المرور",
+      "currentPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور الجديدة",
+      "requirements": "متطلبات كلمة المرور",
+      "minLength": "6 أحرف على الأقل",
+      "uppercase": "حرف كبير واحد",
+      "number": "رقم واحد",
+      "passwordChanged": "تم تغيير كلمة المرور",
+      "changeSuccess": "تم تغيير كلمة المرور بنجاح",
+      "changeError": "فشل في تغيير كلمة المرور. يرجى المحاولة مرة أخرى."
+    }
+  },
+
+  "notifications": {
+    "title": "الإشعارات",
+    "openCenter": "فتح مركز الإشعارات",
+    "all": "الكل",
+    "info": "معلومات",
+    "success": "نجح",
+    "warning": "تحذير",
+    "error": "خطأ",
+    "markAsRead": "تعليم كمقروء",
+    "markAllRead": "تعليم الكل كمقروء",
+    "remove": "إزالة",
+    "clearAll": "مسح الكل",
+    "noNotifications": "لا توجد إشعارات بعد",
+    "noNotificationsOfType": "لا توجد إشعارات {{type}}",
+    "totalNotifications": "{{count}} إشعار إجمالي",
+    "justNow": "الآن",
+    "minutesAgo": "منذ {{count}} دقيقة",
+    "minutesAgo_plural": "منذ {{count}} دقائق",
+    "hoursAgo": "منذ {{count}} ساعة",
+    "hoursAgo_plural": "منذ {{count}} ساعات",
+    "daysAgo": "منذ {{count}} يوم",
+    "daysAgo_plural": "منذ {{count}} أيام",
+    "loading": "جاري تحميل الإشعارات...",
+    "signingIn": "جاري تسجيل الدخول...",
+    "operationSuccessful": "تمت العملية بنجاح",
+    "operationFailed": "فشلت العملية",
+    "dataUpdated": "تم تحديث البيانات",
+    "recordSaved": "تم حفظ السجل بنجاح",
+    "recordDeleted": "تم حذف السجل بنجاح",
+    "importCompleted": "تم الاستيراد",
+    "exportCompleted": "تم التصدير",
+    "systemMaintenance": "تم جدولة صيانة النظام",
+    "newUpdate": "تحديث جديد متاح للنظام",
+    "backupCompleted": "تم النسخ الاحتياطي بنجاح",
+    "lowStock": "تنبيه انخفاض المخزون",
+    "temperatureAlert": "تنبيه درجة الحرارة",
+    "equipmentMaintenance": "صيانة المعدات مطلوبة"
+  },
+  "test": {
+    "title": "اختبار نظام التدويل",
+    "description": "اختبار نظام التدويل مع دعم العربية والإنجليزية",
+    "current_status": "الحالة الحالية",
+    "system_info": "معلومات النظام والتكوين",
+    "current_language": "اللغة الحالية",
+    "text_direction": "اتجاه النص",
+    "missing_keys": "المفاتيح المفقودة",
+    "i18n_ready": "نظام التدويل جاهز",
+    "rtl_support": "دعم الكتابة من اليمين إلى اليسار",
+    "auto_detection": "الكشف التلقائي",
+    "translation_tests": "اختبارات الترجمة",
+    "key_translations": "اختبار الترجمات الأساسية في كلا اللغتين",
+    "expected": "المتوقع",
+    "rtl_test": "اختبار تخطيط الكتابة من اليمين إلى اليسار",
+    "rtl_description": "اختبار بصري لإمكانيات تخطيط الكتابة من اليمين إلى اليسار",
+    "form_elements": "عناصر النموذج",
+    "test_button": "زر الاختبار",
+    "navigation": "التنقل",
+    "working": "يعمل",
+    "controls": "أدوات التحكم في الاختبار",
+    "switch_to_arabic": "التبديل إلى العربية",
+    "switch_to_english": "التبديل إلى الإنجليزية",
+    "refresh": "تحديث الاختبار"
+  }
+} 

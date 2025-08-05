@@ -1,0 +1,397 @@
+/* Enhanced RTL (Right-to-Left) Support for Arabic Language */
+
+/* Global RTL Layout */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+[dir="rtl"] .text-center {
+  text-align: center;
+}
+
+/* Flexbox Direction Adjustments */
+[dir="rtl"] .flex-row {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .justify-start {
+  justify-content: flex-end;
+}
+
+[dir="rtl"] .justify-end {
+  justify-content: flex-start;
+}
+
+/* Space Reversals */
+[dir="rtl"] .space-x-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .space-x-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .space-x-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+/* Margin Reversals */
+[dir="rtl"] .ml-1 { margin-right: 0.25rem; margin-left: 0; }
+[dir="rtl"] .ml-2 { margin-right: 0.5rem; margin-left: 0; }
+[dir="rtl"] .ml-3 { margin-right: 0.75rem; margin-left: 0; }
+[dir="rtl"] .ml-4 { margin-right: 1rem; margin-left: 0; }
+[dir="rtl"] .ml-6 { margin-right: 1.5rem; margin-left: 0; }
+[dir="rtl"] .ml-8 { margin-right: 2rem; margin-left: 0; }
+[dir="rtl"] .ml-auto { margin-right: auto; margin-left: 0; }
+
+[dir="rtl"] .mr-1 { margin-left: 0.25rem; margin-right: 0; }
+[dir="rtl"] .mr-2 { margin-left: 0.5rem; margin-right: 0; }
+[dir="rtl"] .mr-3 { margin-left: 0.75rem; margin-right: 0; }
+[dir="rtl"] .mr-4 { margin-left: 1rem; margin-right: 0; }
+[dir="rtl"] .mr-6 { margin-left: 1.5rem; margin-right: 0; }
+[dir="rtl"] .mr-8 { margin-left: 2rem; margin-right: 0; }
+[dir="rtl"] .mr-auto { margin-left: auto; margin-right: 0; }
+
+/* Padding Reversals */
+[dir="rtl"] .pl-1 { padding-right: 0.25rem; padding-left: 0; }
+[dir="rtl"] .pl-2 { padding-right: 0.5rem; padding-left: 0; }
+[dir="rtl"] .pl-3 { padding-right: 0.75rem; padding-left: 0; }
+[dir="rtl"] .pl-4 { padding-right: 1rem; padding-left: 0; }
+[dir="rtl"] .pl-6 { padding-right: 1.5rem; padding-left: 0; }
+[dir="rtl"] .pl-8 { padding-right: 2rem; padding-left: 0; }
+[dir="rtl"] .pl-10 { padding-right: 2.5rem; padding-left: 0; }
+
+[dir="rtl"] .pr-1 { padding-left: 0.25rem; padding-right: 0; }
+[dir="rtl"] .pr-2 { padding-left: 0.5rem; padding-right: 0; }
+[dir="rtl"] .pr-3 { padding-left: 0.75rem; padding-right: 0; }
+[dir="rtl"] .pr-4 { padding-left: 1rem; padding-right: 0; }
+[dir="rtl"] .pr-6 { padding-left: 1.5rem; padding-right: 0; }
+[dir="rtl"] .pr-8 { padding-left: 2rem; padding-right: 0; }
+[dir="rtl"] .pr-10 { padding-left: 2.5rem; padding-right: 0; }
+
+/* Border Radius Reversals */
+[dir="rtl"] .rounded-l { border-radius: 0 0.25rem 0.25rem 0; }
+[dir="rtl"] .rounded-r { border-radius: 0.25rem 0 0 0.25rem; }
+[dir="rtl"] .rounded-l-lg { border-radius: 0 0.5rem 0.5rem 0; }
+[dir="rtl"] .rounded-r-lg { border-radius: 0.5rem 0 0 0.5rem; }
+
+/* Transform and Position Reversals */
+[dir="rtl"] .left-0 { right: 0; left: auto; }
+[dir="rtl"] .left-4 { right: 1rem; left: auto; }
+[dir="rtl"] .left-8 { right: 2rem; left: auto; }
+
+[dir="rtl"] .right-0 { left: 0; right: auto; }
+[dir="rtl"] .right-4 { left: 1rem; right: auto; }
+[dir="rtl"] .right-8 { left: 2rem; right: auto; }
+
+/* Form Element RTL Support */
+[dir="rtl"] input[type="text"],
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="password"],
+[dir="rtl"] input[type="search"],
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+}
+
+[dir="rtl"] input[type="number"] {
+  text-align: left; /* Numbers are usually left-aligned even in RTL */
+}
+
+/* Button Icon Spacing RTL */
+[dir="rtl"] .btn-icon-left {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .btn-icon-right {
+  flex-direction: row;
+}
+
+/* Navigation and Menu RTL */
+[dir="rtl"] .nav-menu {
+  text-align: right;
+}
+
+[dir="rtl"] .dropdown-menu {
+  right: 0;
+  left: auto;
+}
+
+[dir="rtl"] .sidebar {
+  right: 0;
+  left: auto;
+}
+
+/* Table RTL Support */
+[dir="rtl"] table {
+  direction: rtl;
+}
+
+[dir="rtl"] th,
+[dir="rtl"] td {
+  text-align: right;
+}
+
+[dir="rtl"] th:first-child,
+[dir="rtl"] td:first-child {
+  border-radius: 0 0.375rem 0.375rem 0;
+}
+
+[dir="rtl"] th:last-child,
+[dir="rtl"] td:last-child {
+  border-radius: 0.375rem 0 0 0.375rem;
+}
+
+/* Card and Modal RTL */
+[dir="rtl"] .card-header {
+  text-align: right;
+}
+
+[dir="rtl"] .modal-header {
+  text-align: right;
+}
+
+/* Icon Adjustments for RTL */
+[dir="rtl"] .icon-arrow-right::before {
+  content: "←";
+}
+
+[dir="rtl"] .icon-arrow-left::before {
+  content: "→";
+}
+
+/* Breadcrumb RTL */
+[dir="rtl"] .breadcrumb {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .breadcrumb-separator::before {
+  content: "←";
+}
+
+/* Tab Navigation RTL */
+[dir="rtl"] .tab-nav {
+  flex-direction: row-reverse;
+}
+
+/* Grid RTL Adjustments */
+[dir="rtl"] .grid-cols-auto {
+  direction: rtl;
+}
+
+/* Tooltip RTL */
+[dir="rtl"] .tooltip {
+  text-align: right;
+}
+
+/* Badge and Tag RTL */
+[dir="rtl"] .badge,
+[dir="rtl"] .tag {
+  direction: rtl;
+}
+
+/* Search Input RTL */
+[dir="rtl"] .search-input {
+  padding-right: 2.5rem;
+  padding-left: 1rem;
+}
+
+[dir="rtl"] .search-icon {
+  right: auto;
+  left: 0.75rem;
+}
+
+/* Calendar RTL Support */
+[dir="rtl"] .calendar {
+  direction: rtl;
+}
+
+[dir="rtl"] .calendar-header {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .calendar-nav-prev {
+  order: 2;
+}
+
+[dir="rtl"] .calendar-nav-next {
+  order: 1;
+}
+
+/* Progress Bar RTL */
+[dir="rtl"] .progress-bar {
+  direction: rtl;
+}
+
+/* Chart and Graph RTL */
+[dir="rtl"] .chart-legend {
+  text-align: right;
+}
+
+/* File Upload RTL */
+[dir="rtl"] .file-upload-area {
+  text-align: right;
+}
+
+/* Notification RTL */
+[dir="rtl"] .notification {
+  text-align: right;
+}
+
+[dir="rtl"] .notification-icon {
+  margin-left: 0.75rem;
+  margin-right: 0;
+}
+
+/* Loading Spinner RTL */
+[dir="rtl"] .loading-text {
+  margin-right: 0.5rem;
+  margin-left: 0;
+}
+
+/* Custom Media Preparation Components RTL */
+[dir="rtl"] .media-selector-grid {
+  direction: rtl;
+}
+
+[dir="rtl"] .batch-preparation-form {
+  text-align: right;
+}
+
+[dir="rtl"] .quality-control-panel {
+  direction: rtl;
+}
+
+/* Animal Management RTL */
+[dir="rtl"] .animal-card {
+  text-align: right;
+}
+
+[dir="rtl"] .animal-details-grid {
+  direction: rtl;
+}
+
+/* Clinical Hub RTL */
+[dir="rtl"] .clinical-workflow {
+  direction: rtl;
+}
+
+[dir="rtl"] .workflow-step {
+  text-align: right;
+}
+
+/* Laboratory Management RTL */
+[dir="rtl"] .lab-result-table {
+  direction: rtl;
+}
+
+[dir="rtl"] .sample-tracking {
+  text-align: right;
+}
+
+/* Finance RTL */
+[dir="rtl"] .invoice-details {
+  text-align: right;
+}
+
+[dir="rtl"] .financial-report {
+  direction: rtl;
+}
+
+/* HR Management RTL */
+[dir="rtl"] .employee-card {
+  text-align: right;
+}
+
+[dir="rtl"] .payroll-table {
+  direction: rtl;
+}
+
+/* Settings RTL */
+[dir="rtl"] .settings-panel {
+  text-align: right;
+}
+
+[dir="rtl"] .settings-tabs {
+  flex-direction: row-reverse;
+}
+
+/* Language Toggle RTL */
+[dir="rtl"] .language-toggle-dropdown {
+  right: 0;
+  left: auto;
+}
+
+/* Responsive RTL Adjustments */
+@media (max-width: 768px) {
+  [dir="rtl"] .mobile-nav {
+    right: 0;
+    left: auto;
+  }
+  
+  [dir="rtl"] .mobile-search {
+    text-align: right;
+  }
+}
+
+/* Print RTL Support */
+@media print {
+  [dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+  }
+  
+  [dir="rtl"] .print-header {
+    text-align: right;
+  }
+  
+  [dir="rtl"] .print-table {
+    direction: rtl;
+  }
+}
+
+/* Animation RTL Adjustments */
+[dir="rtl"] .slide-in-right {
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .slide-in-left {
+  transform: translateX(100%);
+}
+
+[dir="rtl"] .fade-in-right {
+  animation: fadeInLeft 0.3s ease-in-out;
+}
+
+[dir="rtl"] .fade-in-left {
+  animation: fadeInRight 0.3s ease-in-out;
+}
+
+/* Focus States RTL */
+[dir="rtl"] .focus-ring-right {
+  box-shadow: 3px 0 0 0 rgba(59, 130, 246, 0.5);
+}
+
+[dir="rtl"] .focus-ring-left {
+  box-shadow: -3px 0 0 0 rgba(59, 130, 246, 0.5);
+} 

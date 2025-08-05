@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./reprotech-backend
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./reprotech-backend:/app
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./sample_data.db
+      - SECRET_KEY=dev-secret-key-for-testing-only-change-in-production
+      - ENVIRONMENT=development
+      - DEBUG=true
+      - ENABLE_DATABASE=true
+    depends_on:
+      - db
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8002 --reload
+
+  frontend:
+    build: ./reprotech-frontend
+    ports:
+      - "5174:5174"
+    volumes:
+      - ./reprotech-frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_URL=http://localhost:8002
+      - VITE_ENVIRONMENT=development
+    depends_on:
+      - backend
+    command: npm run dev
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: reprotech
+      POSTGRES_USER: reprotech
+      POSTGRES_PASSWORD: reprotech123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
